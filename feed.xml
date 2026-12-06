@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Veille polymères pour batteries au lithium</title>
+    <link>https://kazoo-007.github.io/veille-polymeres-lithium/</link>
+    <atom:link href="https://kazoo-007.github.io/veille-polymeres-lithium/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Synthèse hebdomadaire (chaque lundi) : nature des matériaux, transport, interfaces, structure/propriété, caractérisation.</description>
+    <language>fr-fr</language>
+    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0100</lastBuildDate>
+  </channel>
+</rss>
