@@ -6,6 +6,194 @@
     <atom:link href="https://kazoo-007.github.io/veille-polymeres-lithium/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Synthèse hebdomadaire (chaque lundi) : nature des matériaux, transport, interfaces, structure/propriété, caractérisation.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:00:00 +0100</lastBuildDate>
+    <item>
+      <title>Veille polymères–batteries Li — semaine du 30/11/2026</title>
+      <link>https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-07.html</link>
+      <guid isPermaLink="true">https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-07.html</guid>
+      <pubDate>Sun, 06 Dec 2026 17:00:00 +0100</pubDate>
+      <description><![CDATA[<h1>Veille polymères pour batteries Li — semaine du 30/11/2026 au 06/12/2026</h1>
+<p><em>Numéro test, produit le 06/12/2026. Période couverte : articles mis en ligne du 30/11 au 06/12/2026.</em></p>
+<p><strong>Sources interrogées :</strong> Crossref API (requête « polymer electrolyte lithium », filtre date de mise en ligne, 576 résultats, première page de 60 examinée), puis pages éditeurs (ACS, Wiley, Springer Nature) pour les résumés.
+<strong>Non interrogées cette semaine :</strong> OpenAlex, arXiv, ChemRxiv et PubMed (bloqués ou limités depuis l'environnement d'exécution). La couverture est donc <strong>partielle</strong>.
+<strong>Articles :</strong> environ 20 pertinents repérés, <strong>8 retenus</strong> avec résumé vérifié, 5 signalés sans fiche (résumé non lu).</p>
+<blockquote>
+<p>Toutes les valeurs citées proviennent des résumés des auteurs. Le texte complet n'a pas été lu (sauf mention). Les conditions de mesure absentes du résumé sont notées « non précisé (résumé seul) ».</p>
+</blockquote>
+<h2>Les 3 points de la semaine</h2>
+<ol>
+<li><strong>Immobiliser l'anion pour élever t⁺</strong> : trois articles (JACS, IECR, Sci. China Mater.) revendiquent t_Li⁺ entre 0,57 et 0,79 via des sites cationiques ou des charges qui piègent TFSI⁻. Les méthodes de mesure de t⁺ ne sont pas précisées dans les résumés.</li>
+<li><strong>La polymérisation in situ gagne les interfaces d'anodes alliages</strong> : la polymérisation anionique amorcée par la surface lithiée de Si (ACS Nano) crée une liaison covalente matériau actif/électrolyte, avec un suivi operando de la pression et de l'épaisseur.</li>
+<li><strong>Un regard critique sur la littérature des SPE</strong> : une étude data-driven sur 652 formulations (ACS Appl. Polym. Mater.) attribue l'essentiel des gains de σ publiés aux plastifiants liquides et aux phases secondaires, et non au transport intrinsèque du polymère sec.</li>
+</ol>
+<h2>A1 — Nature des matériaux</h2>
+<p><strong>[A1, A2, A3] Probing the dual effect of polyfluoroalkanes in fluorinated polymer-based quasi-solid-state electrolytes for high-voltage lithium batteries</strong>
+- Référence : P. Li, … W. Zhou, <em>Nature Communications</em>, en ligne le 04/12/2026 — Accès : <strong>ouvert</strong>
+- DOI : <a href="https://doi.org/10.1038/s41467-026-79864-0">10.1038/s41467-026-79864-0</a>
+- Apport clé : copolymères acrylates à motifs carbonate + acrylate à chaîne polyfluoroalkane, solidifiés in situ (électrolyte quasi-solide, donc avec solvant).
+  - Démontré : optimum à 30 mol % d'acrylate fluoré ; σ multipliée par 2 (25 °C) et 3,7 (−30 °C) par rapport au polymère sans polyfluoroalkane ; cyclage stable NCM85 (4,3 V) et LNMO (4,9 V) ; environ 70 % de rétention à −30 °C et 0,1 C.
+  - Affirmé par les auteurs : attraction dipolaire intramoléculaire polyfluoroalkane/segments carbonate, et expulsion du solvant conduisant à une agrégation locale du solvant ; passivation de l'électrode négative.
+- Méthode : non précisée dans le résumé (à lire dans le texte, qui est en accès ouvert).
+- Limites (Déduction :) : seules des valeurs relatives de σ sont données dans le résumé, pas de valeur absolue ; système quasi-solide, donc une partie du transport est probablement assurée par la phase liquide ; le mécanisme d'« agrégation du solvant » demande une preuve spectroscopique (Raman/RMN) à vérifier dans le texte.
+- Intérêt : ★★★</p>
+<p><strong>[A1, A4] Compositionally Tunable Polyether-containing Fluorinated-backbone Graft Copolymer Electrolytes for Lithium Metal Batteries</strong>
+- Référence : J.-X. Xie, … M.-J. Huang, <em>Chinese Journal of Polymer Science</em>, en ligne le 02/12/2026 — Accès : payant (résumé seul)
+- DOI : <a href="https://doi.org/10.1007/s10118-026-3910-4">10.1007/s10118-026-3910-4</a>
+- Apport clé : PVDF-CTFE-g-PPEGMA obtenu par ATRP amorcée à la lumière verte depuis les sites C–Cl ; série en longueur d'oligo(EG), fraction PPEGMA et charge LiTFSI.
+  - Démontré : σ = 7,0 × 10⁻⁵ S cm⁻¹ (30 °C) et 4,2 × 10⁻⁴ S cm⁻¹ (60 °C) ; oxydation apparente vers 4,16 V ; t_Li⁺ = 0,37 (60 °C) ; Li|Li 1000 h à 60 °C et 0,13 mA cm⁻² ; LFP|Li 91,8 % après 160 cycles à 0,1 C.
+  - Affirmé par les auteurs : séparation des rôles, le squelette fluoré assure la mécanique et la stabilité oxydative, les greffons polyéther assurent le transport.
+- Méthode : non précisée dans le résumé.
+- Limites (Déduction :) : architecture bien contrôlée, utile pour une étude structure/propriété ; mais performances de cyclage modestes (0,13 mA cm⁻², 0,1 C, 60 °C) ; t⁺ typique d'un polyéther.
+- Intérêt : ★★☆</p>
+<h2>A2 — Propriétés de transport</h2>
+<p><strong>[A1, A2, A3] Dual-Anchoring Solvation Programming in Polymer Electrolytes for Stable Lithium–Metal Batteries</strong>
+- Référence : S. Jiang, … Z. Li, <em>J. Am. Chem. Soc.</em>, en ligne le 01/12/2026 — Accès : payant (résumé seul)
+- DOI : <a href="https://doi.org/10.1021/jacs.6c19766">10.1021/jacs.6c19766</a>
+- Apport clé : électrolyte quasi-solide PVDF/LiTFSI avec COF hexagonal (HM-COF) et liquide ionique Pyr13FSI qui « ancre » le DMF résiduel.
+  - Démontré : σ = 2,2 × 10⁻³ S cm⁻¹ et t_Li⁺ = 0,79 à température ambiante ; Li||Li plus de 6800 h ; Li||LFP 92,6 % après 400 cycles à 1 C ; Li||LCO plus de 550 cycles à 0,5 C ; NCM811 à 4,6 V et 60 °C.
+  - Affirmé par les auteurs : le COF favorise la dissociation et freine TFSI⁻ ; Pyr13FSI fixe le DMF par interactions ion–dipôle et limite sa réactivité interfaciale.
+- Méthode : non précisée dans le résumé (la référence Evans–Vincent–Bruce 1987 est citée, donc probablement Bruce–Vincent pour t⁺).
+- Limites (Déduction :) : système à plusieurs ions (Li⁺, Pyr13⁺, TFSI⁻, FSI⁻) plus solvant résiduel, où un t⁺ obtenu par Bruce–Vincent est difficile à interpréter ; ce σ élevé reflète un gel PVDF/DMF/liquide ionique, pas un SPE sec ; la densité de courant des 6800 h n'est pas précisée.
+- Intérêt : ★★☆</p>
+<p><strong>[A2, A3] Quaternized Tröger's Base Polymer Enables Synergistic Cation–Anion Regulation in Solid Polymer Electrolytes for Stable Lithium Metal Batteries</strong>
+- Référence : Y. Wei, … P. Feng, C. Lin, <em>Ind. Eng. Chem. Res.</em>, en ligne le 02/12/2026 — Accès : payant (résumé seul)
+- DOI : <a href="https://doi.org/10.1021/acs.iecr.6c04331">10.1021/acs.iecr.6c04331</a>
+- Apport clé : polymère de base de Tröger quaternisé (QTBP) utilisé comme charge dans PEO/LiTFSI ; les sites N coordinent Li⁺, les ammoniums quaternaires immobilisent TFSI⁻.
+  - Démontré : σ = 7,83 × 10⁻⁵ S cm⁻¹ à 60 °C ; t_Li⁺ = 0,57 ; fenêtre 6,0 V vs Li/Li⁺ ; Li|Li plus de 1400 h ; LFP|Li 85,4 % après 600 cycles à 0,5 C.
+  - Affirmé par les auteurs : reconstruction de la coordination de Li⁺ et diffusion accélérée, d'après des simulations MD.
+- Méthode : MD ; autres méthodes non précisées dans le résumé.
+- Limites (Déduction :) : σ faible pour 60 °C ; une fenêtre de 6,0 V pour une matrice PEO est probablement surestimée (LSV, choix de l'électrode et de la vitesse de balayage) ; la diffusion accélérée vient de la simulation, sans mesure PFG-NMR mentionnée.
+- Intérêt : ★☆☆</p>
+<h2>A3 — Interfaces</h2>
+<p><strong>[A3, A5] Surface-Initiated In Situ Anionic Polymerization Enables Intimate Silicon/Polymer-Electrolyte Integration for Durable Solid-State Batteries</strong>
+- Référence : H. Shen, … Y. Sun, <em>ACS Nano</em>, en ligne le 01/12/2026 — Accès : payant (résumé seul)
+- DOI : <a href="https://doi.org/10.1021/acsnano.6c18325">10.1021/acsnano.6c18325</a>
+- Apport clé : des espèces organolithiées formées à la surface d'anodes alliages (Si, Sn, Ge, In) amorcent la polymérisation anionique d'un triacrylate (ETPTA), en plus de la polymérisation en volume ; on obtient une liaison covalente matériau actif/électrolyte polymère.
+  - Démontré : charge critique de rupture interfaciale (microscratch) de 0,103 à 0,211 N ; surface électrochimiquement active environ 3,9 fois plus grande ; LCO||Si/C (1100 mAh g⁻¹) avec gonflement réduit de 79 % à moins de 5 % après 10 cycles (suivi operando pression/épaisseur) ; pouch de 1,11 Ah avec 97,1 % de rétention après 300 cycles.
+  - Affirmé par les auteurs : la surface d'alliage devient « initiateur intrinsèque » et non plus substrat passif.
+- Méthode : microscratch, EIS, suivi operando pression/épaisseur, DFT (citée en références).
+- Limites (Déduction :) : la comparaison du gonflement ne porte que sur 10 cycles ; la nature exacte de l'amorceur organolithié est à vérifier dans le texte ; pertinent à la fois pour A3 et A5.
+- Intérêt : ★★★</p>
+<p><strong>[A3] Anion-Philic, Solvent-Phobic Conducting Polymer Interlayer Directing Anion-Derived Solid Electrolyte Interphase Evolution for High-Areal-Capacity Silicon Anodes</strong>
+- Référence : S. Hong, … W. B. Kim, <em>Adv. Funct. Mater.</em>, en ligne le 02/12/2026 — Accès : payant (résumé seul)
+- DOI : <a href="https://doi.org/10.1002/adfm.80090">10.1002/adfm.80090</a>
+- Apport clé : couche intermédiaire de PANI dopée HTFSI sur Si (électrolyte liquide) : sites N protonés anion-philes, domaines CF₃ solvophobes, SEI riche en LiF.
+  - Démontré : 11,15 mAh cm⁻² ; 1841,37 mAh g⁻¹ à 10 A g⁻¹ ; 96,5 % de rétention après 350 cycles à 0,5 A g⁻¹ ; cellules complètes avec cathode riche en Ni (valeurs non précisées dans le résumé).
+  - Affirmé par les auteurs : la chimie de la couche oriente la SEI vers une composition dérivée de l'anion ; le PANI conjugué accélère la cinétique.
+- Méthode : non précisée dans le résumé (XPS probable, d'après les références).
+- Limites (Déduction :) : ce sont des revêtements polymères conducteurs, pas des électrolytes ; le lien causal entre couche et SEI dérivée de l'anion demande une analyse de profondeur (XPS/ToF-SIMS) à vérifier.
+- Intérêt : ★★☆</p>
+<h2>A4 — Relation structure/propriété</h2>
+<p><strong>[A4, A2] Data-Driven Design Rules for Solid Polymer Electrolytes toward High-Performance Lithium Batteries</strong>
+- Référence : B. Bhattacharyya, … B. Nandan, <em>ACS Appl. Polym. Mater.</em>, en ligne le 30/11/2026 — Accès : payant (résumé seul)
+- DOI : <a href="https://doi.org/10.1021/acsapm.6c03998">10.1021/acsapm.6c03998</a>
+- Apport clé : jeu de 652 formulations expérimentales de SPE (20 ans de littérature), constitué avec l'aide d'un LLM ; cheminformatique, classification ML, DFT, optimisation multi-objectifs (σ, résistance en traction, stabilité).
+  - Démontré : dans ce jeu de données, les hausses de σ sont surtout associées aux plastifiants liquides et aux phases secondaires (corrélation statistique).
+  - Affirmé par les auteurs : un « overbinding trap » des matrices éther (sur-coordination de Li⁺, d'après la DFT) ; la conception homogène serait arrivée à un plafond ; il faudrait des architectures découplées (squelettes 3D rigides, charges actives) pour dépasser 10⁻⁴ S cm⁻¹.
+- Méthode : curation par LLM, ML, DFT.
+- Limites (Déduction :) : le biais de curation par LLM et l'hétérogénéité des protocoles de mesure de σ limitent la portée des conclusions ; « plafond fondamental » est une affirmation forte qui repose sur une corrélation, pas sur une démonstration physique.
+- Intérêt : ★★★</p>
+<p><strong>[A4, A2] Protonation-mediated microstructure tuning of aramid nanofiber frameworks enabling crystallization-suppressed solid polymer electrolytes for lithium metal batteries</strong>
+- Référence : L. Song, … Z. Lu, <em>Science China Materials</em> (Letter), en ligne le 30/11/2026 — Accès : payant (résumé en chinois seul)
+- DOI : <a href="https://doi.org/10.1007/s40843-026-4558-8">10.1007/s40843-026-4558-8</a>
+- Apport clé : squelette de nanofibres d'aramide (ANF) dont la microstructure est réglée par les conditions de protonation (eau/éthanol, réseau lâche et interconnecté), imprégné de PEO/LiTFSI ; la cristallisation du PEO est supprimée.
+  - Démontré : σ = 272,1 µS cm⁻¹ à 60 °C ; t_Li⁺ = 0,75 ; fenêtre 5,25 V ; résistance en traction 2,90 MPa ; Li|Li plus de 2300 h ; Li|LFP plus de 2600 cycles à 1 C ; 69 % après 500 cycles à 9,31 mg cm⁻².
+  - Affirmé par les auteurs : la morphologie du squelette gouverne le transport et le dépôt de Li, d'après des simulations de champ de phase.
+- Méthode : simulation de champ de phase plus caractérisations non précisées.
+- Limites (Déduction :) : t⁺ = 0,75 est élevé pour PEO/LiTFSI sans immobilisation chimique de l'anion, la méthode est à vérifier ; le résumé a été traduit depuis le chinois.
+- Intérêt : ★★☆</p>
+<h2>A5 — Caractérisation</h2>
+<p>Aucune méthode de caractérisation nouvelle cette semaine dans l'échantillon examiné. La plus notable est le suivi <strong>operando pression/épaisseur</strong> de l'article ACS Nano (voir A3).</p>
+<h2>Repérés, sans fiche (résumé non lu)</h2>
+<ul>
+<li>Processing History in Polymer Electrolytes: Material States, Directional Ion Transport, and Temporal Stability — <em>Polym. Eng. Sci.</em> — <a href="https://doi.org/10.1002/pen.71061">10.1002/pen.71061</a></li>
+<li>Competitive Coordination-Driven Ion Transport in Electrospun PEO/TiO₂ Composite Solid Electrolytes — <em>J. Appl. Polym. Sci.</em> — <a href="https://doi.org/10.1002/app.71870">10.1002/app.71870</a></li>
+<li>Multifunctional Flame-Retardant Gel Polymer Electrolyte Enabling Dual-Interface Stabilization — <em>Small Methods</em> — <a href="https://doi.org/10.1002/smtd.71268">10.1002/smtd.71268</a></li>
+<li>ZIF-67-Coated Siloxane-Bridged In Situ Gelled Electrolyte — <em>J. Electrochem. Soc.</em> — <a href="https://doi.org/10.1149/1945-7111/aec810">10.1149/1945-7111/aec810</a></li>
+<li>Janus Quasi-Solid Electrolyte for Decoupled Interphase Regulation in 4.6 V NMC811 Li-Metal Batteries — <em>Energy &amp; Fuels</em> — <a href="https://doi.org/10.1021/acs.energyfuels.6c04898">10.1021/acs.energyfuels.6c04898</a></li>
+</ul>
+<h2>Tendances et signaux faibles</h2>
+<ul>
+<li>Déduction : la plupart des systèmes « solides » de la semaine sont en réalité quasi-solides ou gélifiés (DMF résiduel, solvants, liquides ioniques). Cela rejoint directement le diagnostic de l'étude data-driven (ACS APM).</li>
+<li>Déduction : les valeurs de t⁺ élevées (0,57 à 0,79) se multiplient sans que la méthode soit précisée dans les résumés ; il faut une vérification systématique (Bruce–Vincent vs PFG-NMR vs électrophorèse RMN).</li>
+<li>Déduction : les fenêtres de stabilité au-delà de 5 V pour des matrices PEO restent à considérer avec prudence.</li>
+</ul>
+<h2>Tableau récapitulatif</h2>
+<table>
+<thead>
+<tr>
+<th>Titre (court)</th>
+<th>Axe</th>
+<th>Matériau</th>
+<th>σ / t⁺ (démontré, d'après le résumé)</th>
+<th>DOI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Polyfluoroalkanes QSE</td>
+<td>A1-A3</td>
+<td>Acrylates carbonate/fluorés in situ</td>
+<td>σ ×2 (25 °C), ×3,7 (−30 °C)</td>
+<td>10.1038/s41467-026-79864-0</td>
+</tr>
+<tr>
+<td>Graft PVDF-CTFE-g-PPEGMA</td>
+<td>A1, A4</td>
+<td>Copolymère greffé fluoré/polyéther</td>
+<td>7,0 × 10⁻⁵ (30 °C) ; t⁺ 0,37</td>
+<td>10.1007/s10118-026-3910-4</td>
+</tr>
+<tr>
+<td>Dual-anchoring PVDF</td>
+<td>A1-A3</td>
+<td>PVDF/COF/Pyr13FSI/DMF</td>
+<td>2,2 × 10⁻³ (TA) ; t⁺ 0,79</td>
+<td>10.1021/jacs.6c19766</td>
+</tr>
+<tr>
+<td>Tröger's base QTBP</td>
+<td>A2, A3</td>
+<td>PEO/LiTFSI + QTBP</td>
+<td>7,83 × 10⁻⁵ (60 °C) ; t⁺ 0,57</td>
+<td>10.1021/acs.iecr.6c04331</td>
+</tr>
+<tr>
+<td>SIP Si/PE</td>
+<td>A3, A5</td>
+<td>ETPTA polymérisé sur Si</td>
+<td>non précisé</td>
+<td>10.1021/acsnano.6c18325</td>
+</tr>
+<tr>
+<td>PANI-HTFSI interlayer</td>
+<td>A3</td>
+<td>PANI dopée sur Si</td>
+<td>non applicable</td>
+<td>10.1002/adfm.80090</td>
+</tr>
+<tr>
+<td>Data-driven SPE</td>
+<td>A4</td>
+<td>652 formulations</td>
+<td>non applicable</td>
+<td>10.1021/acsapm.6c03998</td>
+</tr>
+<tr>
+<td>ANF/PEO</td>
+<td>A4, A2</td>
+<td>Aramide + PEO/LiTFSI</td>
+<td>2,72 × 10⁻⁴ (60 °C) ; t⁺ 0,75</td>
+<td>10.1007/s40843-026-4558-8</td>
+</tr>
+</tbody>
+</table>
+<h2>À lire en priorité</h2>
+<ol>
+<li><strong>Data-Driven Design Rules for SPE</strong> (<a href="https://doi.org/10.1021/acsapm.6c03998">10.1021/acsapm.6c03998</a>) : un regard critique sur 20 ans de SPE, à discuter avec prudence vu le biais de curation.</li>
+<li><strong>Surface-Initiated In Situ Anionic Polymerization</strong> (<a href="https://doi.org/10.1021/acsnano.6c18325">10.1021/acsnano.6c18325</a>) : une chimie d'interface originale (liaison covalente Si/électrolyte), avec mesure operando et validation en pouch de 1,11 Ah.</li>
+<li><strong>Polyfluoroalkanes in QSE</strong> (<a href="https://doi.org/10.1038/s41467-026-79864-0">10.1038/s41467-026-79864-0</a>) : accès ouvert, relation structure/transport des segments fluorés et performance à −30 °C.</li>
+</ol>]]></description>
+    </item>
   </channel>
 </rss>
