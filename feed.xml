@@ -6,7 +6,220 @@
     <atom:link href="https://kazoo-007.github.io/veille-polymeres-lithium/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Synthèse hebdomadaire (chaque dimanche, 20h) : nature des matériaux, transport, interfaces, structure/propriété, caractérisation.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:59:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:45:00 +0100</lastBuildDate>
+    <item>
+      <title>Édition spéciale — Liants d&#x27;électrode : 15 articles marquants 2024–2026</title>
+      <link>https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-07-special-liants-2024-2026.html</link>
+      <guid isPermaLink="true">https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-07-special-liants-2024-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:45:00 +0100</pubDate>
+      <description>Le procédé sec dépend encore du PTFE, et ses limites sont maintenant comprises : réduction irréversible du PTFE vers 1,2 V vs Li/Li⁺ côté graphite (LiF + défluoration), contrainte PFAS, faible adhésion. Les réponses : isoler le PTFE du graphite (enrobage PEO), réduire le PTFE de plus de 70 % (liant « bollard »), contrôler la nanofibrillation. Pour Si et S, la dissipation d&#x27;énergie compte plus que l&#x27;adhésion seule : réseaux mécaniquement entrelacés (daisy chains), réticulation covalente + liaisons H, liant viscoélastique à facteur de perte élevé. Les variations de volume se gèrent par la mécani</description>
+      <content:encoded><![CDATA[<div style="font-size:1.22em;line-height:1.6"><h1>Édition spéciale : liants d'électrode pour batteries au lithium, 15 articles marquants 2024–2026</h1>
+<p><em>Édition exceptionnelle du 07/12/2026. Sélection par nombre de citations (OpenAlex, relevé le 07/12/2026) parmi les articles 2024–2026 dont le titre porte sur un liant (binder), puis équilibrée entre anodes Si, cathodes et procédé sec, Li–S, tout-solide, durabilité et sécurité. Quelques articles 2025–2026 moins cités sont ajoutés pour leur intérêt.</em></p>
+<p><strong>Sources :</strong> OpenAlex (« binder » dans le titre et/ou résumé + lithium, triés par citations), pages éditeurs (Nature, Springer, Wiley, Science Partner Journals, Cell Press) pour les résumés, licences et figures.
+<strong>Limites :</strong> pas une revue exhaustive. Le classement par citations favorise 2024. Valeurs tirées des résumés uniquement ; « n.p. » quand le résumé ne donne pas de chiffre.
+<strong>Exclus :</strong> articles sur batteries Zn–I₂ et Zn (hors périmètre), électrodes « binder-free », et un article Energy Storage Materials 2024 (liant fluoré pour Si) dont le résumé n'a pas pu être lu.</p>
+<blockquote>
+<p>Figures : reproduites seulement pour les articles sous licence CC (Nature Communications, Advanced Materials, Advanced Science, Nano-Micro Letters, Energy Material Advances), sans modification, avec attribution. Aucune figure pour les autres.</p>
+</blockquote>
+<h2>Les 3 points de la période</h2>
+<ol>
+<li><strong>Le procédé sec dépend encore du PTFE, et ses limites sont maintenant comprises</strong> : réduction irréversible du PTFE vers 1,2 V vs Li/Li⁺ côté graphite (LiF + défluoration), contrainte PFAS, faible adhésion. Les réponses : isoler le PTFE du graphite (enrobage PEO), réduire le PTFE de plus de 70 % (liant « bollard »), contrôler la nanofibrillation.</li>
+<li><strong>Pour Si et S, la dissipation d'énergie compte plus que l'adhésion seule</strong> : réseaux mécaniquement entrelacés (daisy chains), réticulation covalente + liaisons H, liant viscoélastique à facteur de perte élevé. Les variations de volume se gèrent par la mécanique du réseau.</li>
+<li><strong>Le liant devient un composant fonctionnel sur tout le cycle de vie</strong> : conducteur électronique (PEDOT, suppression du noir de carbone), conducteur ionique (tout-solide), électrocatalytique (Li–S), soluble dans l'eau pour le recyclage direct, et source de H₂ en emballement thermique.</li>
+</ol>
+<h2>À lire en priorité</h2>
+<ol>
+<li><strong>PTFE as dry-process binder for high-loading graphite anodes</strong> (Joule 2024, <a href="https://doi.org/10.1016/j.joule.2024.01.028">10.1016/j.joule.2024.01.028</a>) : identifie le mécanisme de réduction du PTFE et le contourne, avec une pouch à 258,7 Wh kg⁻¹.</li>
+<li><strong>Electron-conductive binder for Si in low-pressure all-solid-state batteries</strong> (Nat. Commun. 2025, <a href="https://doi.org/10.1038/s41467-025-66851-0">10.1038/s41467-025-66851-0</a>) : PEDOT copolymère sans fluor, sans carbone, à 5 MPa, avec une pouch de 233 mAh. Accès ouvert.</li>
+<li><strong>A water-soluble binder for recyclable LIBs</strong> (Nature Sustainability 2026, <a href="https://doi.org/10.1038/s41893-026-01773-3">10.1038/s41893-026-01773-3</a>) : séricine réticulée, séparation des matériaux actifs en moins d'1 min dans l'eau à 50 °C.</li>
+</ol>
+<h2>Vue d'ensemble</h2>
+<hr/><p><strong>[A1, A4] Achievements, challenges, and perspectives in the design of polymer binders for advanced lithium-ion batteries</strong>
+- Référence : Q. He et al., <em>Chem. Soc. Rev.</em> 53(13), 7091 (2024) — 233 citations — Accès : aucune licence ouverte identifiée
+- DOI : <a href="https://doi.org/10.1039/d4cs00366g">10.1039/d4cs00366g</a>
+- Apport clé : revue des liants naturels, synthétiques non conducteurs et électroniquement conducteurs, pour anodes et cathodes.
+  - Affirmé par les auteurs : deux modèles de défaillance du liant, « interface failure » et « degradation failure » ; proposition de paramètres de liant applicables à la plupart des LIB.
+- Méthode : revue bibliographique.
+- Limites (Déduction :) : les paramètres proposés sont des critères de conception, non validés par une étude comparative propre.
+- Figures : non reproduites (aucune licence ouverte identifiée).
+- Intérêt : ★★☆ (cadre de lecture pour la suite)</p>
+<h2>Anodes silicium</h2>
+<hr/><p><strong>[A1, A4] Durable and Damageless Supramolecular Binder for Fast, Stable Si-Based Anodes (DCMIN@PAA)</strong>
+- Référence : Z. Liu et al., <em>J. Am. Chem. Soc.</em> 146(50), 34491 (2024) — 104 citations — Accès : aucune licence ouverte identifiée
+- DOI : <a href="https://doi.org/10.1021/jacs.4c11217">10.1021/jacs.4c11217</a>
+- Apport clé : réseau mécaniquement entrelacé de [an]daisy chains (dialkylammonium / benzo-24-crown-8) associé au PAA.
+  - Démontré : anode Si pur, rétention élevée sur plus de 1050 cycles à 1 C ; réponse à 5 C ; meilleure stabilité en pouch maison.
+  - Affirmé par les auteurs : la reconnaissance hôte–invité dissipe l'énergie et limite l'accumulation de dommages ; liant soluble dans l'eau, ce qui facilite le recyclage de l'anode.
+- Méthode : non détaillée dans le résumé.
+- Limites (Déduction :) : la valeur de rétention et la charge surfacique ne sont pas données dans le résumé ; « pouch maison » sans capacité indiquée.
+- Figures : non reproduites (page ACS protégée par une vérification anti-robot).
+- Intérêt : ★★★</p>
+<hr/><p><strong>[A1, A2, A3] An Advanced 3D Crosslinked Conductive Binder for Silicon Anodes (POD-c-GL)</strong>
+- Référence : Y. Yu et al., <em>Angew. Chem. Int. Ed.</em> 64(6), e202418794 (2025, en ligne 12/2024) — 94 citations — Accès : aucune licence ouverte identifiée
+- DOI : <a href="https://doi.org/10.1002/anie.202418794">10.1002/anie.202418794</a>
+- Apport clé : polyoxadiazole conducteur réticulé in situ par le glycérol ; réseau de liaisons covalentes et hydrogène.
+  - Démontré : ICE élevée, bonne tenue en régime et en cyclage (valeurs n.p. dans le résumé).
+  - Affirmé par les auteurs : l'équilibre covalent / liaisons H dissipe les contraintes et stabilise la SEI ; le réseau conducteur facilite le transfert électronique.
+- Méthode : non détaillée dans le résumé.
+- Limites (Déduction :) : aucun chiffre dans le résumé ; la conductivité électronique du liant seul est à vérifier dans le texte.
+- Figures : non reproduites (aucune licence ouverte identifiée).
+- Intérêt : ★★☆</p>
+<h2>Cathodes et procédé sec (dry electrode)</h2>
+<hr/><p><strong>[A3, A1] Removing electrochemical constraints on PTFE as dry-process binder for high-loading graphite anodes</strong>
+- Référence : Z. Wei et al., <em>Joule</em> 8, 1350 (2024) — 124 citations — Accès : aucune licence ouverte identifiée
+- DOI : <a href="https://doi.org/10.1016/j.joule.2024.01.028">10.1016/j.joule.2024.01.028</a>
+- Apport clé : mécanisme de réduction du PTFE au contact du graphite et parade par enrobage PEO.
+  - Démontré : réduction irréversible du PTFE vers 1,2 V vs Li/Li⁺ ; enrobage PEO qui supprime ce pic ; pouch NM75 (4,8 mAh cm⁻²) ‖ graphite (5,2 mAh cm⁻²) en procédé sec à 258,7 Wh kg⁻¹ ; décomposition irréversible initiale ramenée de 52,91 % à 16,34 %.
+  - Affirmé par les auteurs : la réduction remplace partiellement F par H sur la chaîne, avec formation de LiF (appuyé par DFT).
+- Méthode : électrochimie en demi-cellule et pouch, DFT (électroaffinité PTFE vs PVDF).
+- Limites (Déduction :) : la PEO isolante électronique ajoute de la résistance interfaciale ; optimum étroit de taux d'enrobage.
+- Figures : non reproduites (aucune licence ouverte identifiée).
+- Intérêt : ★★★</p>
+<hr/><p><strong>[A1, A4] Bollard-Anchored Binder System for High-Loading Cathodes Fabricated via Dry Electrode Process</strong>
+- Référence : J. Kang et al., <em>Adv. Mater.</em> 37(12), e2416872 (2025) — 48 citations — Accès : <strong>ouvert (CC BY-NC 4.0)</strong>
+- DOI : <a href="https://doi.org/10.1002/adma.202416872">10.1002/adma.202416872</a>
+- Apport clé : double liant « bollard hitch » : CMC greffée PAA (le « bollard ») ancrée sur le PTFE (l'« ancre »), pour une fibrillation avec moins de PTFE.
+  - Démontré : PTFE réduit de plus de 70 % ; cathodes jusqu'à 90 mg cm⁻² (15,6 mAh cm⁻²).
+  - Affirmé par les auteurs : meilleure conductivité ionique et résistance mécanique ; adapté à la haute tension ; présenté comme le premier liant « PTFE-less » pour la fibrillation.
+- Méthode : FTIR des liants, cyclage galvanostatique 2,5–4,25 V, comparaison PVdF (voie humide) / PTFE / PC (voie sèche).
+- Limites (Déduction :) : il reste du PTFE (donc la question PFAS n'est que réduite) ; tenue à haute tension affirmée, pas chiffrée dans le résumé.
+- Figures (extraites de l'article, CC BY-NC 4.0) :</p>
+<p><img style="max-width:100%;height:auto" alt="Figure 1, Kang et al., Adv. Mater. 2025" src="https://advanced.onlinelibrary.wiley.com/cms/asset/8e04eee5-1bb4-4116-88a2-c6896e177343/adma202416872-fig-0001-m.jpg" /></p>
+<p><em>Figure 1 — Schéma des liants dans la cathode : PVdF (voie humide), PTFE (voie sèche) et système PC/PTFE. © J. Kang et al., Adv. Mater. 2025, <a href="https://doi.org/10.1002/adma.202416872">10.1002/adma.202416872</a>, CC BY-NC 4.0.</em></p>
+<p><img style="max-width:100%;height:auto" alt="Figure 4, Kang et al., Adv. Mater. 2025" src="https://advanced.onlinelibrary.wiley.com/cms/asset/71e85999-57b0-460e-a554-5170eb560ffd/adma202416872-fig-0004-m.jpg" /></p>
+<p><em>Figure 4 — Spectres FTIR (PAA, CMC, PC) et schéma de formation du PC. © J. Kang et al., Adv. Mater. 2025, <a href="https://doi.org/10.1002/adma.202416872">10.1002/adma.202416872</a>, CC BY-NC 4.0.</em>
+- Intérêt : ★★★</p>
+<hr/><p><strong>[A4, A5] How Binder Nanofibration Affects the Active-Material Microenvironment in Battery Electrodes?</strong>
+- Référence : C.-Y. Ma et al., <em>Adv. Funct. Mater.</em> 35(2), 2412193 (2025, en ligne 10/2024) — 24 citations — Accès : aucune licence ouverte identifiée
+- DOI : <a href="https://doi.org/10.1002/adfm.202412193">10.1002/adfm.202412193</a>
+- Apport clé : relie le degré de nanofibrillation du PTFE (réglé par calandrage et taux de liant) aux propriétés électrochimiques et mécaniques.
+  - Démontré : microstructure, relaxation mécanique, flexion et mouillage comparés par analyse mécanique dynamique ; meilleure tenue en régime et en cyclage en demi-cellule pour l'électrode la plus fibreuse.
+  - Affirmé par les auteurs : la capillarité accrue du réseau fibreux améliore le mouillage par l'électrolyte.
+- Méthode : DMA, essais de flexion, mouillage, cyclage en demi-cellule.
+- Limites (Déduction :) : demi-cellules uniquement ; pas de chiffre dans le résumé.
+- Figures : non reproduites (aucune licence ouverte identifiée).
+- Intérêt : ★★☆ (méthode transposable)</p>
+<hr/><p><strong>[A1, A2] An Alternative Polymer Material to PVDF Binder and Carbon Additive (PEDOT:PSSTFSI)</strong>
+- Référence : I. M. Nugraha et al., <em>Adv. Sci.</em> 11(46), e2409403 (2024) — 32 citations — Accès : <strong>ouvert (CC BY 4.0)</strong>
+- DOI : <a href="https://doi.org/10.1002/advs.202409403">10.1002/advs.202409403</a>
+- Apport clé : PEDOT:PSSTFSI remplace à la fois le PVDF et le noir de carbone dans une cathode LiFe₀,₄Mn₀,₆PO₄.
+  - Démontré : conductivité électronique et coefficient de diffusion du Li dans l'électrode supérieurs à PVDF + noir de carbone ; meilleures performances à fort régime et à forte charge ; bonne cyclabilité longue.
+  - Affirmé par les auteurs : suppression du solvant toxique (NMP).
+- Méthode : XPS (C1s, F1s, O1s, N1s, S2p), conductivité, voltammétrie à différentes vitesses, cyclage.
+- Limites (Déduction :) : chimie LFMP (tension modérée) ; la stabilité oxydante à plus haute tension reste à démontrer.
+- Figures (extraites de l'article, CC BY 4.0) :</p>
+<p><img style="max-width:100%;height:auto" alt="Scheme 1, Nugraha et al., Adv. Sci. 2024" src="https://advanced.onlinelibrary.wiley.com/cms/asset/5251d2a1-abb1-450f-8109-c598462a0009/advs9882-fig-0007-m.jpg" /></p>
+<p><em>Scheme 1 — Préparation du complexe PEDOT:PSSTFSI. © I. M. Nugraha et al., Adv. Sci. 2024, <a href="https://doi.org/10.1002/advs.202409403">10.1002/advs.202409403</a>, CC BY 4.0.</em></p>
+<p><img style="max-width:100%;height:auto" alt="Figure 2, Nugraha et al., Adv. Sci. 2024" src="https://advanced.onlinelibrary.wiley.com/cms/asset/e0ab72e6-2fc3-4255-97ad-5f3f42447bcf/advs9882-fig-0002-m.jpg" /></p>
+<p><em>Figure 2 — Conductivité électrique du composite PVDF:CB et de PEDOT:PSSTFSI. © I. M. Nugraha et al., Adv. Sci. 2024, <a href="https://doi.org/10.1002/advs.202409403">10.1002/advs.202409403</a>, CC BY 4.0.</em>
+- Intérêt : ★★☆</p>
+<hr/><p><strong>[A1, A4] Cellulose Elementary Fibrils as Deagglomerated Binder for High-Mass-Loading Electrodes</strong>
+- Référence : Y.-K. Hong et al., <em>Nano-Micro Lett.</em> 17, 112 (2025) — 36 citations — Accès : <strong>ouvert (CC BY 4.0)</strong>
+- DOI : <a href="https://doi.org/10.1007/s40820-024-01642-8">10.1007/s40820-024-01642-8</a>
+- Apport clé : fibrilles élémentaires de cellulose (CEF) issues du bois, désagglomérées par rupture des liaisons H intermoléculaires (accepteur de proton + agent hydrotrope).
+  - Démontré : cathode OLO à 50 mg cm⁻² (12,5 mAh cm⁻²) ; 445,4 Wh kg⁻¹ au niveau cellule.
+  - Affirmé par les auteurs : surface et densité de charge anionique accrues, meilleure dispersion avec le carbone, réaction redox homogène dans l'épaisseur, moins de réactions parasites.
+- Méthode : analyse structurale des liaisons H, stabilité de dispersion des slurries, MEB, cyclage contre Li métal.
+- Limites (Déduction :) : la densité d'énergie est calculée sur une cellule contre Li métal ; à confirmer en cellule complète.
+- Figures (extraites de l'article, CC BY 4.0) :</p>
+<p><img style="max-width:100%;height:auto" alt="Fig. 1, Hong et al., Nano-Micro Lett. 2025" src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs40820-024-01642-8/MediaObjects/40820_2024_1642_Fig1_HTML.png" /></p>
+<p><em>Fig. 1 — Structure hiérarchique de la cellulose du bois et comparaison de dispersion et des chemins ion/électron. © Y.-K. Hong et al., Nano-Micro Lett. 2025, <a href="https://doi.org/10.1007/s40820-024-01642-8">10.1007/s40820-024-01642-8</a>, CC BY 4.0.</em></p>
+<p><img style="max-width:100%;height:auto" alt="Fig. 4, Hong et al., Nano-Micro Lett. 2025" src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs40820-024-01642-8/MediaObjects/40820_2024_1642_Fig4_HTML.png" /></p>
+<p><em>Fig. 4 — Performances des cathodes OLO (MEB PVDF vs CEF, électrochimie). © Y.-K. Hong et al., Nano-Micro Lett. 2025, <a href="https://doi.org/10.1007/s40820-024-01642-8">10.1007/s40820-024-01642-8</a>, CC BY 4.0.</em>
+- Intérêt : ★★☆</p>
+<hr/><p><strong>[A1, A2] A new universal aqueous conductive binder via esterification-reinforced electrostatic/H-bonded self-assembly</strong>
+- Référence : F. Zhang et al., <em>Energy Environ. Sci.</em> 17(1), 238 (2024) — 71 citations — Accès : aucune licence ouverte identifiée
+- DOI : <a href="https://doi.org/10.1039/d3ee02377j">10.1039/d3ee02377j</a>
+- Apport clé : CNT carboxylés entrelacés dans des membranes souples formées par le produit de neutralisation PAA / 6-amino-1-hexanol.
+  - Affirmé par les auteurs : liant aqueux « universel », forte capacité surfacique et bonne stabilité.
+- Méthode : non détaillée (résumé graphique seulement).
+- Limites (Déduction :) : aucun chiffre accessible dans le résumé ; à lire en texte intégral avant de conclure.
+- Figures : non reproduites (page RSC protégée par une vérification anti-robot).
+- Intérêt : ★☆☆</p>
+<h2>Lithium–soufre</h2>
+<hr/><p><strong>[A4, A3] A Highly Damping, Crack-Insensitive and Self-Healable Binder for Li–S Batteries</strong>
+- Référence : M. Si et al., <em>Adv. Energy Mater.</em> 14(14), 2303991 (2024) — 81 citations — Accès : aucune licence ouverte identifiée
+- DOI : <a href="https://doi.org/10.1002/aenm.202303991">10.1002/aenm.202303991</a>
+- Apport clé : liant viscoélastique dont le module de perte est proche du module de conservation sur une large gamme de fréquences (facteur de perte très élevé), obtenu en ajustant des domaines électrolyte-philes / électrolyte-phobes.
+  - Démontré (d'après le résumé) : capacité spécifique élevée et bonne rétention en cyclage long (valeurs n.p.).
+  - Affirmé par les auteurs : amortissement, émoussement des fissures, autoréparation ; groupes zwitterioniques pendants qui fixent les polysulfures et favorisent le transport ionique.
+- Méthode : rhéologie (balayage en fréquence), cyclage Li–S.
+- Limites (Déduction :) : pas de chiffre de charge en soufre ni de ratio E/S dans le résumé.
+- Figures : non reproduites (aucune licence ouverte identifiée).
+- Intérêt : ★★☆</p>
+<hr/><p><strong>[A1, A3] Wide temperature range adaptable electric field driven binder for Li–S batteries (GSCC)</strong>
+- Référence : W. Jiang et al., <em>Nat. Commun.</em> 16, 7860 (2025) — 55 citations — Accès : <strong>ouvert (CC BY-NC-ND 4.0)</strong>
+- DOI : <a href="https://doi.org/10.1038/s41467-025-62909-1">10.1038/s41467-025-62909-1</a>
+- Apport clé : liant à mécanisme électrocatalytique stable, qui adsorbe et convertit les polysulfures, s'autorépare à chaud et soutient l'électrode à froid.
+  - Démontré : 780 mAh g⁻¹ à 5 C ; 470 mAh g⁻¹ à 0,1 C et −40 °C ; fonctionnement sur une plage de 100 °C.
+  - Affirmé par les auteurs : la stabilité sur toute la plage vient du seul liant.
+- Méthode : électrochimie, spectroscopies et calculs sur les espèces soufrées, piles bouton et pouches.
+- Limites (Déduction :) : charge en soufre et ratio E/S à vérifier dans le texte ; les performances extrêmes (5 C, −40 °C) sont probablement obtenues à faible charge.
+- Figures (extraites de l'article, CC BY-NC-ND 4.0, sans modification) :</p>
+<p><img style="max-width:100%;height:auto" alt="Fig. 1, Jiang et al., Nat. Commun. 2025" src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-62909-1/MediaObjects/41467_2025_62909_Fig1_HTML.png" /></p>
+<p><em>Fig. 1 — Schéma du liant GSCC et avantages structuraux des polymères. © W. Jiang et al., Nat. Commun. 2025, <a href="https://doi.org/10.1038/s41467-025-62909-1">10.1038/s41467-025-62909-1</a>, CC BY-NC-ND 4.0.</em></p>
+<p><img style="max-width:100%;height:auto" alt="Fig. 3, Jiang et al., Nat. Commun. 2025" src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-62909-1/MediaObjects/41467_2025_62909_Fig3_HTML.png" /></p>
+<p><em>Fig. 3 — Performances Li‖S en pile bouton et en pouch avec le liant GSCC. © W. Jiang et al., Nat. Commun. 2025, <a href="https://doi.org/10.1038/s41467-025-62909-1">10.1038/s41467-025-62909-1</a>, CC BY-NC-ND 4.0.</em>
+- Intérêt : ★★☆</p>
+<h2>Tout-solide (sulfures)</h2>
+<hr/><p><strong>[A1, A2, A3] Electron-conductive binder for silicon negative electrode enabling low-pressure all-solid-state batteries</strong>
+- Référence : S. Jun et al., <em>Nat. Commun.</em> 17, 156 (2026, en ligne le 05/12/2025) — 33 citations — Accès : <strong>ouvert (CC BY-NC-ND 4.0)</strong>
+- DOI : <a href="https://doi.org/10.1038/s41467-025-66851-0">10.1038/s41467-025-66851-0</a>
+- Apport clé : PEDOT:P(SSx-co-MAy), liant conducteur électronique, sans fluor, procédé aqueux, pour électrode Si sans électrolyte solide.
+  - Démontré : à 5 MPa, la connectivité électronique se rompt à la délithiation avec un liant classique, et ce liant corrige le problème ; Si | Li₆PS₅Cl | NCM70 à 30 °C et 5 MPa : 134 mAh g⁻¹ à 0,5 C, 86 % après 100 cycles ; pouch Si ‖ NCM83 de 233 mAh.
+  - Affirmé par les auteurs : conductivité suffisante pour supprimer le carbone ; plateforme pratique pour les ASSB à haute énergie.
+- Méthode : mesures ex situ de connectivité électronique, demi-cellules (Li-In) ‖ Si, cellules complètes et pouch.
+- Limites (Déduction :) : 100 cycles seulement en cellule complète ; la capacité est rapportée à la cathode.
+- Figures (extraites de l'article, CC BY-NC-ND 4.0, sans modification) :</p>
+<p><img style="max-width:100%;height:auto" alt="Fig. 1, Jun et al., Nat. Commun. 2026" src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-66851-0/MediaObjects/41467_2025_66851_Fig1_HTML.png" /></p>
+<p><em>Fig. 1 — Conception des liants conducteurs PPMA (PEDOT:P(SSx-co-MAy)). © S. Jun et al., Nat. Commun. 2026, <a href="https://doi.org/10.1038/s41467-025-66851-0">10.1038/s41467-025-66851-0</a>, CC BY-NC-ND 4.0.</em></p>
+<p><img style="max-width:100%;height:auto" alt="Fig. 5, Jun et al., Nat. Commun. 2026" src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-66851-0/MediaObjects/41467_2025_66851_Fig5_HTML.png" /></p>
+<p><em>Fig. 5 — Cellules complètes Si ‖ NCM à 30 °C et 5 MPa. © S. Jun et al., Nat. Commun. 2026, <a href="https://doi.org/10.1038/s41467-025-66851-0">10.1038/s41467-025-66851-0</a>, CC BY-NC-ND 4.0.</em>
+- Intérêt : ★★★</p>
+<hr/><p><strong>[A1, A2] Stable Binder Boosting Sulfide Solid Electrolyte Thin Membrane for All-Solid-State Li Batteries</strong>
+- Référence : X. Zhao et al., <em>Energy Mater. Adv.</em> (2024), article 0074 — 78 citations — Accès : <strong>ouvert (CC BY 4.0)</strong>
+- DOI : <a href="https://doi.org/10.34133/energymatadv.0074">10.34133/energymatadv.0074</a>
+- Apport clé : liant photopolymérisé in situ (DMAEMA + PEGDA + LiTFSI) compatible avec Li₆PS₅Cl, pour une membrane mince autoportante.
+  - Démontré : résistance en traction 1,46 MPa ; membrane de 40 µm à 90 % pds de Li₆PS₅Cl ; σ = 1,23 mS cm⁻¹ à température ambiante ; 1000 cycles avec 76,92 % de rétention à 0,2 C et 60 °C ; LiCoO₂ à 15,2 mg cm⁻² : 123,0 mAh g⁻¹ (1,87 mAh cm⁻²), 89,93 % après 200 cycles.
+  - Affirmé par les auteurs : la stabilité chimique vient du choix du solvant et des groupes fonctionnels.
+- Méthode : étude des interactions solvant / Li₆PS₅Cl (DRX, Raman), photopolymérisation, cellules tout-solide.
+- Limites (Déduction :) : cyclage long à 60 °C ; cathode LiCoO₂ peu représentative des chimies actuelles.
+- Figures (extraites de l'article, CC BY 4.0) :</p>
+<p><img style="max-width:100%;height:auto" alt="Fig. 2, Zhao et al., Energy Mater. Adv. 2024" src="https://spj.science.org/cms/10.34133/energymatadv.0074/asset/a09fb2c1-0e63-4b85-a492-ca38f1db5d20/assets/graphic/energymatadv.0074.fig.002.jpg" /></p>
+<p><em>Fig. 2 — Procédé de préparation de la membrane d'électrolyte sulfure. © X. Zhao et al., Energy Mater. Adv. 2024, <a href="https://doi.org/10.34133/energymatadv.0074">10.34133/energymatadv.0074</a>, CC BY 4.0.</em></p>
+<p><img style="max-width:100%;height:auto" alt="Fig. 4, Zhao et al., Energy Mater. Adv. 2024" src="https://spj.science.org/cms/10.34133/energymatadv.0074/asset/6a63a996-80cd-4f56-a638-a733fcb15a07/assets/graphic/energymatadv.0074.fig.004.jpg" /></p>
+<p><em>Fig. 4 — Cyclage long LiCoO₂ | membrane Li₆PS₅Cl | LiMg. © X. Zhao et al., Energy Mater. Adv. 2024, <a href="https://doi.org/10.34133/energymatadv.0074">10.34133/energymatadv.0074</a>, CC BY 4.0.</em>
+- Intérêt : ★★☆</p>
+<h2>Durabilité et sécurité</h2>
+<hr/><p><strong>[A1] A water-soluble binder for recyclable lithium-ion batteries</strong>
+- Référence : S. Wu et al., <em>Nature Sustainability</em> 9, 575 (2026, en ligne le 24/02/2026) — 24 citations — Accès : payant
+- DOI : <a href="https://doi.org/10.1038/s41893-026-01773-3">10.1038/s41893-026-01773-3</a>
+- Apport clé : liant soluble dans l'eau, obtenu par réticulation supramoléculaire de la séricine (protéine naturelle) par l'acide sulfurique.
+  - Démontré : performances comparables au PVDF sur NCM111 ; pouch de 1,3 Ah, 85,0 % après 500 cycles ; NCM111 et graphite entièrement détachés des collecteurs en moins d'1 min dans l'eau à 50 °C.
+  - Affirmé par les auteurs : intègre l'économie circulaire dès la conception (analyse technico-économique dans l'article).
+- Méthode : caractérisation du liant, cyclage NCM111, recyclage direct, analyse technico-économique.
+- Limites (Déduction :) : NCM111 et non une chimie riche en Ni ; la sensibilité à l'humidité pendant la fabrication et l'usage n'est pas discutée dans le résumé.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★★</p>
+<hr/><p><strong>[A5, A1] Hydrogen generated from binders: An overlooked thermal runaway source in LIBs</strong>
+- Référence : K. Chen et al., <em>J. Energy Chem.</em> 109, 602 (2025) — 36 citations — Accès : aucune licence ouverte identifiée
+- DOI : <a href="https://doi.org/10.1016/j.jechem.2025.06.004">10.1016/j.jechem.2025.06.004</a>
+- Apport clé : mécanisme général de production de H₂ par décomposition des liants d'anode au contact du graphite lithié.
+  - Démontré : sur 6 liants (PVDF, CMC, PVP, alginate, PTFE, PAN), 5 possèdent des liaisons hydrogénées (FTIR) ; le PTFE n'en a pas et ne produit pas de H₂ ; par DSC, les structures cycliques augmentent la stabilité thermique et rendent la production de H₂ plus difficile.
+  - Affirmé par les auteurs : les liaisons contenant H sont la source fondamentale du H₂ ; l'effondrement de l'anode aggrave la réaction Li–électrolyte.
+- Méthode : FTIR, DSC des liants seuls et en mélange avec du graphite lithié.
+- Limites (Déduction :) : pas de quantification du H₂ en cellule réelle dans le résumé ; à mettre en regard de la réduction du PTFE côté graphite (Joule 2024).
+- Figures : non reproduites (aucune licence ouverte identifiée).
+- Intérêt : ★★☆</p>
+<h2>Tendances 2024–2026</h2>
+<ul>
+<li>Déduction : le PTFE est à la fois indispensable (procédé sec, aucun H₂ en emballement) et problématique (réduction à bas potentiel, PFAS). Les travaux convergent vers des systèmes hybrides qui en utilisent moins ou l'isolent.</li>
+<li>Déduction : les liants conducteurs électroniques de type PEDOT (Adv. Sci. 2024, Nat. Commun. 2026) permettent de supprimer le noir de carbone, surtout en tout-solide où la connectivité électronique se perd à basse pression.</li>
+<li>Déduction : les critères mécaniques évoluent de l'adhésion vers la dissipation (facteur de perte, réseaux entrelacés), mesurée par rhéologie et DMA.</li>
+<li>Déduction : la fin de vie (recyclage direct, sécurité thermique) devient un critère de conception du liant, et non plus un sujet séparé.</li>
+</ul>
+<p><a href="https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-07-special-liants-2024-2026.html">Version complète avec sommaire et tableau récapitulatif</a></p></div>]]></content:encoded>
+    </item>
     <item>
       <title>Édition spéciale — 15 articles marquants 2024–2026</title>
       <link>https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-06-special-2024-2026.html</link>
