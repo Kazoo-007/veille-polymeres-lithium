@@ -6,6 +6,7 @@ Usage : python3 -I outils/build.py <racine_depot> AAAA-MM-JJ "titre de l'entrée
 """
 import sys, re, html as h, xml.dom.minidom, markdown
 root,date,title,pub=sys.argv[1:5]
+font=int(sys.argv[5]) if len(sys.argv)>5 else 18  # taille de police (px) de la page ; flux agrandi en proportion
 B="https://kazoo-007.github.io/veille-polymeres-lithium"
 md=open(f"{root}/syntheses/{date}.md",encoding="utf-8").read()
 
@@ -26,8 +27,8 @@ css="""
 :root{color-scheme:light dark;--fg:#1d1d1f;--bg:#fff;--mut:#666;--ln:#0b5cad;--bd:#ddd}
 @media (prefers-color-scheme:dark){:root{--fg:#e8e8e8;--bg:#121212;--mut:#aaa;--ln:#6db3ff;--bd:#333}}
 html{-webkit-text-size-adjust:100%}
-body{font-family:-apple-system,system-ui,sans-serif;font-size:18px;line-height:1.6;max-width:40rem;margin:0 auto;padding:1rem 1.1rem 3rem;color:var(--fg);background:var(--bg)}
-h1{font-size:1.35rem;line-height:1.3}h2{font-size:1.15rem;border-bottom:1px solid var(--bd);padding-bottom:.2rem;margin-top:2rem}
+body{font-family:-apple-system,system-ui,sans-serif;font-size:__FONT__px;line-height:1.6;max-width:40rem;margin:0 auto;padding:1rem 1.1rem 3rem;color:var(--fg);background:var(--bg)}
+h1{font-size:1.35em;line-height:1.3}h2{font-size:1.15em;border-bottom:1px solid var(--bd);padding-bottom:.2rem;margin-top:2rem}
 a{color:var(--ln);word-break:break-word}img{max-width:100%;height:auto;display:block;margin:.6rem 0;border-radius:4px}
 ul{padding-left:1.1rem}li{margin:.35rem 0}hr{border:0;border-top:1px dashed var(--bd);margin:1.6rem 0}
 blockquote{color:var(--mut);border-left:3px solid var(--bd);margin:0;padding-left:.8rem;font-size:.92rem}
@@ -36,7 +37,7 @@ table{border-collapse:collapse;font-size:.85rem;width:100%}td,th{border:1px soli
 @media (max-width:700px){table,thead,tbody,tr,td,th{display:block}thead{display:none}tr{border:1px solid var(--bd);border-radius:6px;margin:.6rem 0;padding:.3rem}td{border:0;padding:.15rem .3rem}}
 """
 page=(f'<!DOCTYPE html>\n<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-      f'<title>{h.escape(title)}</title><style>{css}</style></head><body>'
+      f'<title>{h.escape(title)}</title><style>{css.replace("__FONT__",str(font))}</style></head><body>'
       f'<p><a href="../index.html">← Toutes les synthèses</a> · <a href="../feed.xml">Fil RSS</a></p>\n'
       f'<nav><strong>Sommaire</strong><ul>{toc}</ul></nav>\n{body}\n</body></html>')
 open(f"{root}/syntheses/{date}.html","w",encoding="utf-8").write(page)
@@ -51,6 +52,7 @@ fb=markdown.markdown(feed_md,extensions=["tables"])
 fb=re.sub(r'<p><strong>\[','<hr/><p><strong>[',fb)
 fb=re.sub(r'src="img/',f'src="{B}/syntheses/img/',fb)
 fb=re.sub(r'<img ',r'<img style="max-width:100%;height:auto" ',fb)
+if font>18: fb=f'<div style="font-size:{font/18:.2f}em;line-height:1.6">{fb}</div>'
 fb=re.sub(r'href="(\d{4}-\d{2}-\d{2}[^"]*\.html)"',rf'href="{B}/syntheses/\1"',fb)
 # description courte : texte des 3 points
 pts=re.findall(r'(?m)^\d\. (.+)$',first[0][1]) if first else []
