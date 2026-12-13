@@ -6,7 +6,156 @@
     <atom:link href="https://kazoo-007.github.io/veille-polymeres-lithium/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Synthèse hebdomadaire (chaque dimanche, 20h) : nature des matériaux, transport, interfaces, structure/propriété, caractérisation.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:30:00 +0100</lastBuildDate>
+    <item>
+      <title>Veille polymères–batteries Li — semaine du 07/12/2026</title>
+      <link>https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-13.html</link>
+      <guid isPermaLink="true">https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-13.html</guid>
+      <pubDate>Sun, 13 Dec 2026 20:30:00 +0100</pubDate>
+      <description>Le PVDF domine la semaine, et sa solvatation est le vrai sujet : solvant transitoire THF guidé par Flory–Huggins pour sortir du Li(DMF)ₓ⁺, COF sulfoné dans un PVDF-TrFE relaxeur, couche PVDF greffée sur LLZTO. Trois façons de contrôler le solvant résiduel. Les composites polymère/céramique passent par une chimie d&#x27;interface dédiée : siloxane fluoré entre PVDF et LATP (t⁺ = 0,60), PVDF déshydrofluoré sur LLZTO jusqu&#x27;à 80 % pds de céramique. Une étude de neutrons rappelle que le procédé compte autant que le matériau : dans une cathode PEO/NMC622 à 85 % pds, la voie fondue ralentit moins la dynam</description>
+      <content:encoded><![CDATA[<div style="font-size:1.17em;line-height:1.6"><h1>Veille polymères pour batteries Li — semaine du 07/12/2026 au 13/12/2026 (exécution du dimanche 20h)</h1>
+<p><strong>Sources interrogées :</strong> OpenAlex (18 requêtes : électrolytes polymères, GPE, SPE, single-ion, PEO, PDOL, polymérisation in situ, liants, revêtements ; publication entre le 07/12 et le 13/12/2026), Crossref pour vérifier les DOI et les licences, pages éditeurs (Wiley, IOP) pour les figures.
+<strong>Non interrogées :</strong> PubMed, arXiv, ChemRxiv en direct (seulement via OpenAlex). Les articles très récents peuvent manquer dans OpenAlex.
+<strong>Articles :</strong> 23 candidats pertinents, <strong>11 fiches</strong> (10 articles originaux, 1 revue). Exclus : 4 sans résumé accessible (J. Energy Storage ×3, Ionics), 1 mis en ligne avant la période (Chem. Commun., créé le 10/11/2026), 1 thèse/rapport.</p>
+<blockquote>
+<p>Figures : seules les figures publiées sous licence ouverte sont reproduites, sans modification et avec attribution. Aucun schéma ni graphe n'est construit par la veille.</p>
+</blockquote>
+<h2>Les 3 points de la semaine</h2>
+<ol>
+<li><strong>Le PVDF domine la semaine, et sa solvatation est le vrai sujet</strong> : solvant transitoire THF guidé par Flory–Huggins pour sortir du [Li(DMF)ₓ]⁺, COF sulfoné dans un PVDF-TrFE relaxeur, couche PVDF greffée sur LLZTO. Trois façons de contrôler le solvant résiduel.</li>
+<li><strong>Les composites polymère/céramique passent par une chimie d'interface dédiée</strong> : siloxane fluoré entre PVDF et LATP (t⁺ = 0,60), PVDF déshydrofluoré sur LLZTO jusqu'à 80 % pds de céramique.</li>
+<li><strong>Une étude de neutrons rappelle que le procédé compte autant que le matériau</strong> : dans une cathode PEO/NMC622 à 85 % pds, la voie fondue ralentit moins la dynamique segmentaire que la voie solvant (QENS).</li>
+</ol>
+<h2>À lire en priorité</h2>
+<ol>
+<li><strong>Segmental dynamics in PEO-based solid-state cathodes</strong> (J. Phys. Energy, <a href="https://doi.org/10.1088/2515-7655/aecaf7">10.1088/2515-7655/aecaf7</a>) : QENS + SANS à contraste sur cathode composite réelle ; accès ouvert.</li>
+<li><strong>Transient solvent strategy for gradient solvation in PVDF-HFP</strong> (Small, <a href="https://doi.org/10.1002/smll.77091">10.1002/smll.77091</a>) : approche thermodynamique explicite, pouch à 502 Wh kg⁻¹.</li>
+<li><strong>In situ polymerized 1,3,5-trioxépane</strong> (Adv. Funct. Mater., <a href="https://doi.org/10.1002/adfm.80168">10.1002/adfm.80168</a>) : un nouveau monomère cyclique qui corrige la faiblesse oxydante du PDOL.</li>
+</ol>
+<h2>A1 / A2 — Nature des matériaux et transport</h2>
+<hr/><p><strong>[A1, A2, A3] In Situ Polymerized Electrolyte via Tailored Cyclic Structure of Ether for High-Voltage Li Metal Batteries</strong>
+- Référence : Y. Ning et al., <em>Adv. Funct. Mater.</em>, e80168, en ligne le 09/12/2026 — Accès : payant (signalé ouvert par OpenAlex, à vérifier)
+- DOI : <a href="https://doi.org/10.1002/adfm.80168">10.1002/adfm.80168</a>
+- Apport clé : 1,3,5-trioxépane (TOP) comme monomère, à la place du DOL, pour un électrolyte polymérisé in situ.
+  - Démontré : σ = 1,4 mS cm⁻¹ à température ambiante ; stabilité oxydante 4,8 V ; t⁺ = 0,53 ; compatible LFP, LCO et NCM811.
+  - Affirmé par les auteurs : plus d'oxygène dans le cycle abaisse la HOMO ; la ROP est amorcée lentement par le sel de lithium, ce qui simplifie le procédé.
+- Méthode : non détaillée dans le résumé.
+- Limites (Déduction :) : méthode de mesure de t⁺ et durée de cyclage NCM811 non précisées ; le monomère résiduel, problème cité pour le DOL, n'est pas quantifié dans le résumé.
+- Figures : non reproduites (aucune licence ouverte identifiée sur la version éditeur).
+- Intérêt : ★★★</p>
+<hr/><p><strong>[A1, A2, A3] Transient Solvent Strategy Enables Gradient-Solvation in Polymer Electrolytes</strong>
+- Référence : Y. Yin et al., <em>Small</em>, e77091, en ligne le 10/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1002/smll.77091">10.1002/smll.77091</a>
+- Apport clé : PVDF-HFP mis en forme avec du THF (paramètre d'interaction χ &lt; 0,5, évaporation rapide) pour éviter la solvatation [Li(DMF)ₓ]⁺ ; solvatation en gradient : cœur PEGDME fortement coordinant, « coquille » FEC faiblement coordinante.
+  - Démontré : 4,6 V vs Li/Li⁺ ; σ = 7,4 × 10⁻⁴ S cm⁻¹ ; Li‖Li &gt; 3000 h à TA ; NCM811‖Li 84,2 % après 400 cycles (25 °C, 1 C) ; LFP‖Li 81,2 % après 1000 cycles à 5 C ; &gt; 100 cycles à 15 mg cm⁻² ; pouch à 502 Wh kg⁻¹.
+  - Affirmé par les auteurs : SEI riche en LiF dérivée de l'anion ; la théorie de Flory–Huggins guide la formulation.
+- Méthode : non détaillée dans le résumé (Flory–Huggins comme cadre).
+- Limites (Déduction :) : électrolyte plastifié (PEGDME, FEC), donc quasi-solide ; le nombre de cycles de la pouch n'est pas donné.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★★</p>
+<hr/><p><strong>[A1, A2, A4] Asymmetric Nanostructured Block Copolymer Electrolytes With Phosphate-Functionalized Gyroid Pathways</strong>
+- Référence : S. Vishwakarma et al., <em>J. Polym. Sci.</em>, en ligne le 10/12/2026 — Accès : <strong>ouvert (CC BY-NC 4.0)</strong>
+- DOI : <a href="https://doi.org/10.1002/pola.70407">10.1002/pola.70407</a>
+- Apport clé : GPE asymétrique à copolymères à blocs phosphatés ; peau mince à structure double gyroïde (recuit sous vapeur de solvant, SVA) sur une sous-couche spongieuse.
+  - Démontré : lamelles perforées (SVA court) σ ≈ 1,5 × 10⁻⁵ S cm⁻¹ à 70 °C ; gyroïde bien formé &gt; 10⁻⁴ S cm⁻¹ ; gonflé par LiTFSI 1 M dans PC ≈ 3 × 10⁻³ S cm⁻¹ à 70 °C.
+  - Affirmé par les auteurs : la connectivité des nanochemins gouverne σ ; la peau gyroïde pourrait faire barrière aux dendrites (non démontré dans le résumé).
+- Méthode : AFM et FFT, phosphorylation de PS-b-PHEMA, EIS, Arrhenius.
+- Limites (Déduction :) : toutes les valeurs à 70 °C ; pas de cyclage Li métal dans le résumé.
+- Figures (extraites de l'article, CC BY-NC 4.0) :</p>
+<p><img style="max-width:100%;height:auto" alt="Figure 3, Vishwakarma et al., J. Polym. Sci. 2026" src="https://onlinelibrary.wiley.com/cms/asset/030cbdfe-bfb8-4c7c-97ce-ae794175c83f/pola70407-fig-0003-m.jpg" /></p>
+<p><em>Figure 3 — Réaction de phosphorylation des chaînes PS-b-PHEMA. © S. Vishwakarma et al., J. Polym. Sci. 2026, <a href="https://doi.org/10.1002/pola.70407">10.1002/pola.70407</a>, CC BY-NC 4.0.</em></p>
+<p><img style="max-width:100%;height:auto" alt="Figure 5, Vishwakarma et al., J. Polym. Sci. 2026" src="https://onlinelibrary.wiley.com/cms/asset/bd46b49d-0ebd-49d2-bb43-b671afa173b0/pola70407-fig-0005-m.jpg" /></p>
+<p><em>Figure 5 — Courbes d'Arrhenius de la conductivité ionique selon le recuit. © S. Vishwakarma et al., J. Polym. Sci. 2026, <a href="https://doi.org/10.1002/pola.70407">10.1002/pola.70407</a>, CC BY-NC 4.0.</em>
+- Intérêt : ★★☆</p>
+<hr/><p><strong>[A1, A2, A3] Sulfonated COF-Regulated Relaxor Ferroelectric Polymer Electrolyte for 506.7 Wh kg⁻¹ LMBs</strong>
+- Référence : K. Yan et al., <em>ACS Appl. Mater. Interfaces</em>, en ligne le 09/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1021/acsami.6c20132">10.1021/acsami.6c20132</a>
+- Apport clé : COF sulfoné lithié (TpPa-SO₃Li) dans un gel PVDF-TrFE, pour garder le caractère relaxeur et fixer PF₆⁻.
+  - Démontré : polarisation maximale 2,6 µC cm⁻² ; t⁺ de 0,34 à 0,51 ; Li‖Li &gt; 600 h ; NCM811 haute charge, 100 cycles à 80 % ; pouch 506,7 Wh kg⁻¹ sur 70 cycles.
+  - Affirmé par les auteurs : la sulfonation casse l'ordre à longue distance du COF, ce qui préserve le comportement relaxeur ; SEI riche en LiF.
+- Méthode : non détaillée dans le résumé.
+- Limites (Déduction :) : le lien entre relaxeur ferroélectrique et dépôt du Li reste corrélatif ; 70 cycles en pouch.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★☆</p>
+<hr/><p><strong>[A1, A3] POSS Nanocage-Crosslinked Gel Polymer Electrolyte for High-Temperature Li Metal Batteries</strong>
+- Référence : H. Zhou et al., <em>Small Methods</em>, e71288, en ligne le 07/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1002/smtd.71288">10.1002/smtd.71288</a>
+- Apport clé : GPE par copolymérisation in situ acrylonitrile / POSS acryloxy (APOSS) ; les cages POSS lient FSI⁻.
+  - Démontré : Li‖LFP 65 % après 1000 cycles à 0,5 C et 60 °C ; 88,5 % sur 100 cycles à 90 °C ; pouch NCM622 sans emballement au clou.
+  - Affirmé par les auteurs : mobilité anionique restreinte, σ et t⁺ accrus (valeurs n.p.) ; SEI riche en silicate de lithium répartie dans toute l'épaisseur.
+- Méthode : non détaillée dans le résumé.
+- Limites (Déduction :) : σ et t⁺ non chiffrés dans le résumé ; à 60 °C, 65 % de rétention reste modeste.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★☆</p>
+<h2>A3 — Composites polymère/céramique et interfaces</h2>
+<hr/><p><strong>[A3, A2] Fluorinated Cyclotrisiloxane-Mediated Interfacial Coupling in PVDF/LATP Composite Solid Electrolytes</strong>
+- Référence : H. Chen et al., <em>Angew. Chem.</em> (édition allemande, DOI 10.1002/ange-…), en ligne le 10/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1002/ange-26-24163">10.1002/ange-26-24163</a>
+- Apport clé : TFSO (cyclotrisiloxane à chaînes trifluoropropyle) comme médiateur moléculaire entre la surface de LATP (cadre siloxane) et PVDF (chaînes fluorées).
+  - Démontré : t⁺ = 0,60 ; Li‖Li &gt; 1400 h à 0,1 mA cm⁻² (0,1 mAh cm⁻²) ; Li‖NCM811 81,9 % après 300 cycles à 0,5 C.
+  - Affirmé par les auteurs : coordination locale du Li⁺ modifiée ; interphase contenant LiF et Si–O.
+- Méthode : calculs et spectroscopies, caractérisation d'interface.
+- Limites (Déduction :) : densité de courant symétrique très faible (0,1 mA cm⁻²) ; σ non donnée dans le résumé.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★☆</p>
+<hr/><p><strong>[A3, A4] PVDF-Mediated Interfacial Coupling Enables Ultrahigh-Ceramic Polymer-in-Ceramic Electrolytes</strong>
+- Référence : J. Chen et al., <em>Ind. Eng. Chem. Res.</em>, en ligne le 07/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1021/acs.iecr.6c04957">10.1021/acs.iecr.6c04957</a>
+- Apport clé : LLZTO enrobé de PVDF dans du PEO ; la surface basique du LLZTO provoque une déshydrofluoration locale qui ancre le PVDF.
+  - Démontré : membranes sans défaut jusqu'à 80 % pds de LLZTO ; à 70 % pds, σ = 4,38 × 10⁻⁴ S cm⁻¹ à 30 °C ; Li‖Li &gt; 400 h ; LFP‖Li 95,5 % après 200 cycles.
+  - Affirmé par les auteurs : interactions dipôle–dipôle PVDF/PEO ; la couche PVDF casse la coordination solvant résiduel–Li⁺.
+- Méthode : non détaillée dans le résumé.
+- Limites (Déduction :) : densités de courant non précisées ; LFP seulement.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★☆</p>
+<hr/><p><strong>[A3, A2] 3D-Printed YSZ Scaffolds With Tunable Channel Architecture for PEO–PVDF Composite Separators</strong>
+- Référence : Y. Liu et al., <em>Adv. Mater. Technol.</em>, e71550, en ligne le 09/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1002/admt.71550">10.1002/admt.71550</a>
+- Apport clé : squelettes 3YSZ imprimés en 3D (canaux de 200 à 800 µm) enrobés de PEO–PVDF, comme séparateurs.
+  - Démontré : t⁺ apparent de 0,43 à 0,55 avec la surface ouverte ; facteur de temps de Sand relatif de 3,08 à 4,94 ; Li–LiMn₂O₄ ≈ 90 mAh g⁻¹ à 1,0 mA cm⁻² (800 µm) contre 82 (600 µm).
+  - Affirmé par les auteurs : la surface ouverte gouverne t⁺ apparent et cyclage ; le diamètre de canal gouverne la polarisation de concentration.
+- Méthode : EIS et DRT.
+- Limites (Déduction :) : canaux millimétriques, loin d'un séparateur industriel ; t⁺ « apparent » en présence d'électrolyte liquide.
+- Figures : non reproduites (article payant).
+- Intérêt : ★☆☆</p>
+<h2>A4 / A5 — Structure, dynamique et caractérisation</h2>
+<hr/><p><strong>[A4, A5] Effects of processing and active-material incorporation on segmental dynamics in PEO-based solid-state cathodes</strong>
+- Référence : A. C. Moy et al., <em>J. Phys. Energy</em>, en ligne le 07/12/2026 — Accès : <strong>ouvert (CC BY 4.0)</strong>
+- DOI : <a href="https://doi.org/10.1088/2515-7655/aecaf7">10.1088/2515-7655/aecaf7</a>
+- Apport clé : cathodes PEO + 85 % pds NMC622 monocristallin, voie fondue sans solvant comparée à l'enduction de slurry.
+  - Démontré : τ de relaxation du PEO augmentée ≈ 1,5× (voie fondue) contre ≈ 2,2× (slurry) ; microstructure dense sans vide en voie fondue ; plus grand écart à la loi de Rouse en slurry ; SANS à contraste (PEO hydrogéné/deutéré) : longueur de corrélation L ≈ 17 Å invariante, pas de couche interfaciale structurellement distincte.
+  - Affirmé par les auteurs : agglomérats et confinement local rendent la dynamique plus hétérogène en slurry ; la voie fondue est plus favorable au transport.
+- Méthode : QENS en fonction de Q, SANS à contraste apparié, microscopie électronique en coupe.
+- Limites (Déduction :) : pas de mesure électrochimique dans le résumé ; « pas de couche interfaciale résolue » dépend de la résolution SANS.
+- Figures : non reproduites (page éditeur sans figures en HTML, version récente).
+- Intérêt : ★★★</p>
+<hr/><p><strong>[A1, A4] Thermal and Mechanical Regulation in Solid Polymer Electrolytes for Lithium Batteries (revue)</strong>
+- Référence : N. He et al., <em>Batteries</em> 12(12), 550, en ligne le 09/12/2026 — Accès : <strong>ouvert (CC BY 4.0)</strong>
+- DOI : <a href="https://doi.org/10.3390/batteries12120550">10.3390/batteries12120550</a>
+- Apport clé : revue du compromis transport / mécanique / thermique dans les SPE, centrée sur la dynamique des chaînes.
+  - Affirmé par les auteurs : la mobilité segmentaire qui transporte Li⁺ provoque aussi fluage et relaxation de contrainte ; un renfort excessif freine le transport ; la température déplace cet équilibre (cristallinité, module, contact).
+- Méthode : revue bibliographique.
+- Limites (Déduction :) : synthèse sans données propres.
+- Figures : non reproduites (une revue reprend souvent des figures de tiers sous d'autres licences).
+- Intérêt : ★☆☆</p>
+<hr/><p><strong>[A1] Gel-polymer-electrolyte Li-ion cells featuring custom geometries</strong>
+- Référence : A. A. Rudnykh et al., <em>Mendeleev Commun.</em>, en ligne le 09/12/2026 — Accès : non précisé
+- DOI : <a href="https://doi.org/10.71267/mencom.8233">10.71267/mencom.8233</a>
+- Apport clé : GPE PVDF-HFP / acétate de cellulose électrofilé directement sur les électrodes, pour des cellules de forme libre.
+  - Démontré : prototype de pouch toroïdale, bonne tenue en régime et récupération de capacité après décharge forte (valeurs n.p.).
+  - Affirmé par les auteurs : la teneur en acétate de cellulose équilibre porosité et viscosité de l'électrolyte liquide.
+- Méthode : électrofilage sur électrode.
+- Limites (Déduction :) : communication courte, aucune valeur dans le résumé.
+- Figures : non reproduites (licence non identifiée).
+- Intérêt : ★☆☆</p>
+<h2>Tendances</h2>
+<ul>
+<li>Déduction : le PVDF et ses copolymères remplacent le PEO comme matrice dominante des articles de la semaine, avec un effort explicite sur le solvant résiduel (DMF).</li>
+<li>Déduction : la chimie d'interface polymère/céramique devient moléculaire (siloxanes fluorés, déshydrofluoration ciblée), et non plus seulement un mélange.</li>
+<li>Déduction : la diffusion de neutrons (QENS, SANS à contraste) s'installe pour relier procédé et dynamique dans les cathodes composites.</li>
+</ul>
+<p><a href="https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-13.html">Version complète avec sommaire et tableau récapitulatif</a></p></div>]]></content:encoded>
+    </item>
     <item>
       <title>Édition spéciale — Liants d&#x27;électrode : 15 articles marquants 2024–2026</title>
       <link>https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-07-special-liants-2024-2026.html</link>
