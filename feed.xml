@@ -6,7 +6,167 @@
     <atom:link href="https://kazoo-007.github.io/veille-polymeres-lithium/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Synthèse hebdomadaire (chaque dimanche, 20h) : nature des matériaux, transport, interfaces, structure/propriété, caractérisation.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:30:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:30:00 +0100</lastBuildDate>
+    <item>
+      <title>Veille polymères–batteries Li — semaine du 14/12/2026</title>
+      <link>https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-20.html</link>
+      <guid isPermaLink="true">https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-20.html</guid>
+      <pubDate>Sun, 20 Dec 2026 20:30:00 +0100</pubDate>
+      <description>Fixer l&#x27;anion devient la stratégie dominante pour t⁺ : liaisons H amide–TFSI⁻ dans un réseau bicontinu (t⁺ = 0,79), polyurée dans un copolymère issu du CO₂ (0,63), MOF réticulé dans le réseau (0,68), et un électrolyte single-ion cyano annoncé à t⁺ ≈ 0,94. La traçabilité isotopique résout enfin le chemin du Li⁺ dans les hybrides : en HIM-SIMS ⁶Li à environ 20 nm, le transport à longue distance dans PEO–LLZO passe surtout par la matrice polymère, pas par la céramique. Les liants deviennent des interfaces actives : PAA greffé pyrène qui relie LCO et carbone jusqu&#x27;à 4,6 V (pouch de 1,2 Ah, 1000 cy</description>
+      <content:encoded><![CDATA[<div style="font-size:1.17em;line-height:1.6"><h1>Veille polymères pour batteries Li — semaine du 14/12/2026 au 20/12/2026 (exécution du dimanche 20h)</h1>
+<p><strong>Sources interrogées :</strong> OpenAlex (requêtes « polymer electrolyte lithium » et « binder lithium », publication entre le 14/12 et le 20/12/2026), Crossref pour vérifier les DOI, pages éditeurs (Wiley, ACS, IOP, MDPI, Frontiers) pour les résumés et les licences.
+<strong>Non interrogées :</strong> PubMed, arXiv, ChemRxiv en direct (seulement via OpenAlex). Les articles très récents peuvent manquer dans OpenAlex.
+<strong>Articles :</strong> une vingtaine de candidats, <strong>11 fiches</strong> (10 articles originaux, 1 revue), 2 signalés sans fiche. Exclus : revues générales hors polymère, articles Na-ion ou Zn, et un article Materials Horizons mis en ligne le 09/11/2026 (hors période).</p>
+<blockquote>
+<p>Figures : seules les figures publiées sous licence ouverte sont reproduites, sans modification et avec attribution. Aucun schéma ni graphe n'est construit par la veille.</p>
+</blockquote>
+<h2>Les 3 points de la semaine</h2>
+<ol>
+<li><strong>Fixer l'anion devient la stratégie dominante pour t⁺</strong> : liaisons H amide–TFSI⁻ dans un réseau bicontinu (t⁺ = 0,79), polyurée dans un copolymère issu du CO₂ (0,63), MOF réticulé dans le réseau (0,68), et un électrolyte single-ion cyano annoncé à t⁺ ≈ 0,94.</li>
+<li><strong>La traçabilité isotopique résout enfin le chemin du Li⁺ dans les hybrides</strong> : en HIM-SIMS ⁶Li à environ 20 nm, le transport à longue distance dans PEO–LLZO passe surtout par la matrice polymère, pas par la céramique.</li>
+<li><strong>Les liants deviennent des interfaces actives</strong> : PAA greffé pyrène qui relie LCO et carbone jusqu'à 4,6 V (pouch de 1,2 Ah, 1000 cycles), liant PEDOT:PSS–lignosulfonate pour Si.</li>
+</ol>
+<h2>À lire en priorité</h2>
+<ol>
+<li><strong>Correlative nanoscale imaging and isotope tracing in hybrid solid electrolytes</strong> (ACS Electrochem., <a href="https://doi.org/10.1021/acselectrochem.6c00472">10.1021/acselectrochem.6c00472</a>) : mesure directe, phase par phase, du chemin du Li⁺ ; accès ouvert.</li>
+<li><strong>Hydrogen-bonding anion anchoring in bicontinuous polymer electrolytes</strong> (Chem. Eur. J., <a href="https://doi.org/10.1002/chem.72016">10.1002/chem.72016</a>) : concilie ancrage anionique et morphologie bicontinue, t⁺ = 0,79.</li>
+<li><strong>Amphiphilic binder for high-voltage LiCoO₂</strong> (Adv. Mater., <a href="https://doi.org/10.1002/adma.76150">10.1002/adma.76150</a>) : liant à double affinité, validé en pouch de 1,2 Ah.</li>
+</ol>
+<h2>A1 / A2 — Nature des matériaux et transport</h2>
+<hr/><p><strong>[A1, A2, A3] Hydrogen-Bonding Anion Anchoring in Bicontinuous Polymer Electrolytes</strong>
+- Référence : M. Lv, C. Qi, X. Wu, Z. Xue, <em>Chem. Eur. J.</em>, en ligne le 15/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1002/chem.72016">10.1002/chem.72016</a>
+- Apport clé : électrolyte bicontinu par séparation de phase induite par polymérisation (PIPS), en une étape : N,N'-méthylènebisacrylamide copolymérisé avec le diacrylate de bisphénol A dans LiTFSI 1 M / TEGDME.
+  - Démontré : σ = 1,2 × 10⁻⁴ S cm⁻¹ ; t⁺ = 0,79 ; Li‖Li &gt; 1400 h à 0,1 mA cm⁻² ; Li‖LFP &gt; 85 % après 900 cycles à 1 C.
+  - Affirmé par les auteurs : les amides ancrent TFSI⁻ par liaison H, ce qui supprime polarisation de concentration et charge d'espace ; les joints de phase ne servent plus de chemin aux dendrites.
+- Méthode : non détaillée dans le résumé.
+- Limites (Déduction :) : électrolyte gonflé de glyme (quasi-solide) ; méthode de mesure de t⁺ non précisée ; densité de courant faible.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★★</p>
+<hr/><p><strong>[A1, A2] Unlocking High-Voltage Li Metal Batteries with Cyano-Reinforced Single-Ion Polymer Electrolytes</strong>
+- Référence : <em>Chem. Mater.</em>, en ligne le 18/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1021/acs.chemmater.6c02272">10.1021/acs.chemmater.6c02272</a>
+- Apport clé : électrolyte polymère single-ion fonctionnalisé par des groupes cyano, pour la haute tension.
+  - Démontré (d'après le résumé Crossref, <strong>à vérifier sur le texte</strong>) : σ = 2,4 × 10⁻³ S cm⁻¹ à TA ; t⁺ ≈ 0,94 ; fenêtre jusqu'à ≈ 5,2 V à 25 °C ; cellules LFP et NCM811 en régime élevé.
+  - Affirmé par les auteurs : cyclage stable (non chiffré).
+- Méthode : non accessible (résumé seul, page éditeur non lue).
+- Limites (Déduction :) : un σ de 10⁻³ S cm⁻¹ pour un single-ion à TA suggère un plastifiant ou un solvant ; à confirmer avant de comparer.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★☆ (à confirmer)</p>
+<hr/><p><strong>[A1, A2] CO₂-Based Polycarbonate-block-polyurea Solid Polymer Electrolytes</strong>
+- Référence : X. Zhang et al., <em>ACS Appl. Mater. Interfaces</em>, en ligne le 16/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1021/acsami.6c14481">10.1021/acsami.6c14481</a>
+- Apport clé : copolymère polycarbonate (issu du CO₂) – polyurée mélangé à LiTFSI, carbonate d'éthylène/éthylène-urée et phosphate de triéthyle (TEP, ignifuge).
+  - Démontré : σ = 1,19 × 10⁻⁴ S cm⁻¹ à 30 °C ; Ea = 0,20 eV ; t⁺ = 0,63 ; ignifuge ; Li‖Li 2300 h à 0,1 mA cm⁻² (&lt; 80 mV) ; 300 cycles à 0,2 C avec 61,26 % de rétention.
+  - Affirmé par les auteurs : la polyurée ancre TFSI⁻ par liaison H.
+- Méthode : non détaillée dans le résumé.
+- Limites (Déduction :) : électrolyte fortement plastifié ; 61 % de rétention à 300 cycles reste faible.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★☆</p>
+<hr/><p><strong>[A1, A2, A4] Glass-Forming Eutectogel Electrolyte Based on a TetraPEG Network</strong>
+- Référence : T. Tashiro et al., <em>ACS Appl. Polym. Mater.</em>, en ligne le 16/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1021/acsapm.6c04342">10.1021/acsapm.6c04342</a>
+- Apport clé : électrolyte eutectique LiTFSA / N-méthylacétamide (NMA) dans un réseau TetraPEG bien défini.
+  - Démontré : ≈ 2 NMA par Li⁺ (IR quantitative), donc paires d'ions de contact même à faible concentration ; agrégats à plus forte concentration ; seule une transition vitreuse, sans cristallisation ; propriétés mécaniques qui croissent avec la teneur en polymère ; insertion réversible dans le graphite avec un additif filmogène.
+  - Affirmé par les auteurs : contribution des interactions PEG–DEE au module élastique ; le réseau conserve le transport du liquide.
+- Méthode : IR quantitative, rhéologie, essais de traction, analyse théorique du module.
+- Limites (Déduction :) : pas de valeur de σ ni de t⁺ dans le résumé ; démonstration en demi-cellule graphite seulement.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★☆ (bon système modèle)</p>
+<hr/><p><strong>[A1, A2] Intrinsically Ion-Conductive Vinylidene Fluoride Terpolymer with Dual Li⁺ Transport Pathways</strong>
+- Référence : Z. Fu et al., <em>Molecules</em> 31(24), 4612, en ligne le 14/12/2026 — Accès : <strong>ouvert (CC BY 4.0)</strong>
+- DOI : <a href="https://doi.org/10.3390/molecules31244612">10.3390/molecules31244612</a>
+- Apport clé : terpolymère P(VDF-TFMAA-LiAA) par polymérisation radicalaire en suspension sous haute pression ; le TFMAA facilite l'incorporation du LiAA.
+  - Démontré : incorporation confirmée par FTIR, RMN et XPS ; σ = 3,67 × 10⁻⁵ S cm⁻¹, plus de deux ordres de grandeur au-dessus du PVDF.
+  - Affirmé par les auteurs : double chemin de transport (Li⁺ mobiles du LiAA + groupes carboxyle/carboxylate du TFMAA).
+- Méthode : FTIR, RMN ¹H et ¹⁹F, XPS, DSC, EIS.
+- Limites (Déduction :) : σ encore faible et température de mesure à vérifier ; aucun test en cellule.
+- Figures (extraites de l'article, CC BY 4.0) :</p>
+<p><img style="max-width:100%;height:auto" alt="Figure 1, Fu et al., Molecules 2026" src="https://mdpi-res.com/molecules/molecules-31-04612/article_deploy/html/images/molecules-31-04612-g001-550.jpg" /></p>
+<p><em>Figure 1 — Voies de synthèse et masses molaires (GPC) de PVDF, P(VDF-TFMAA) et P(VDF-TFMAA-LiAA). © Z. Fu et al., Molecules 2026, <a href="https://doi.org/10.3390/molecules31244612">10.3390/molecules31244612</a>, CC BY 4.0.</em></p>
+<p><img style="max-width:100%;height:auto" alt="Figure 8, Fu et al., Molecules 2026" src="https://mdpi-res.com/molecules/molecules-31-04612/article_deploy/html/images/molecules-31-04612-g008-550.jpg" /></p>
+<p><em>Figure 8 — Mécanisme de conduction ionique proposé pour P(VDF-TFMAA-LiAA). © Z. Fu et al., Molecules 2026, <a href="https://doi.org/10.3390/molecules31244612">10.3390/molecules31244612</a>, CC BY 4.0.</em>
+- Intérêt : ★☆☆</p>
+<h2>A3 — Interfaces et composites</h2>
+<hr/><p><strong>[A3, A1] Covalently Crosslinked MOF-Based Polymer Electrolytes via In Situ Polymerization</strong>
+- Référence : Y. Zhang et al. (Y. Huang), <em>Adv. Energy Mater.</em>, e71948, en ligne le 15/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1002/aenm.71948">10.1002/aenm.71948</a>
+- Apport clé : MOF fonctionnalisés vinyle servant de réticulants, copolymérisés avec des monomères fluorés en un réseau 3D interpénétré.
+  - Démontré : σ = 0,75 mS cm⁻¹ ; t⁺ = 0,68 ; Li‖Li ≈ 4000 h ; SPAN‖Li 1000 cycles, LMFP‖Li 800 cycles ; LMFP à 21,9 mg cm⁻² et 50 % pds de polymère ; pouch LMFP‖Li de 1,2 Ah, 354,9 Wh kg⁻¹, 150 cycles ; tient au pliage, à la découpe et au clou.
+  - Affirmé par les auteurs : tamisage ionique par les interfaces polymère–MOF homogènes et la gaine de solvatation modulée.
+- Méthode : non détaillée dans le résumé.
+- Limites (Déduction :) : polymérisation in situ, donc présence probable de solvant ; 150 cycles en pouch.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★☆</p>
+<hr/><p><strong>[A3, A2] Sulfone-Assisted Regulation of Ion Association and Li-Metal Interfacial Chemistry in PVDF-HFP Electrolytes</strong>
+- Référence : Y. Jiang et al., <em>J. Electrochem. Soc.</em>, manuscrit accepté en ligne le 17/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1149/1945-7111/aed047">10.1149/1945-7111/aed047</a>
+- Apport clé : éthylméthylsulfone (EMS) ajoutée à un électrolyte PVDF-HFP.
+  - Démontré : σ = 4,59 × 10⁻⁴ S cm⁻¹ ; t⁺ apparent = 0,65 ; Li‖Li ≈ 1500 h à 0,1 mA cm⁻² ; densité de courant critique 1,2 mA cm⁻² ; Li‖LFP (1,0–1,3 mg cm⁻²) 91,55 % après 170 cycles à 0,5 C, contre 75,53 % sans EMS.
+  - Affirmé par les auteurs (« suggère ») : l'EMS entre dans la coordination du Li⁺ et affaiblit l'association Li⁺–TFSI⁻ ; interphase côté Li différente (XPS).
+- Méthode : spectroscopies, XPS, MEB, électrochimie.
+- Limites (Déduction :) : charges de cathode très faibles ; résultats d'un manuscrit accepté non mis en page.
+- Figures : non reproduites (article payant).
+- Intérêt : ★☆☆</p>
+<h2>A5 — Caractérisation</h2>
+<hr/><p><strong>[A5, A2] Correlative Nanoscale Imaging and Isotope Tracing Reveal Li Transport Pathways in Hybrid Solid Electrolytes</strong>
+- Référence : V. Benito Olmos, O. De Castro, T. Wirtz, J.-N. Audinot, <em>ACS Electrochem.</em>, en ligne le 14/12/2026 — Accès : <strong>ouvert (CC BY-NC-ND 4.0)</strong>
+- DOI : <a href="https://doi.org/10.1021/acselectrochem.6c00472">10.1021/acselectrochem.6c00472</a>
+- Apport clé : microscopie à ions hélium couplée à la SIMS (HIM-SIMS) avec traçage isotopique ⁶Li sur un électrolyte hybride PEO–LLZO.
+  - Démontré : cartographie chimique à ≈ 20 nm ; enrichissement en ⁶Li plus fort dans les zones riches en polymère ; D effectif ≈ 2 × 10⁻⁹ cm² s⁻¹ à TA et (9,16 ± 0,22) × 10⁻⁹ à 60 °C ; Ea = 0,373 eV.
+  - Affirmé par les auteurs : dans ces conditions, le transport à longue distance est gouverné par la matrice polymère continue.
+- Méthode : HIM-SIMS, imagerie électronique corrélative, diffusion de traceur, 2ᵉ loi de Fick (plaque finie).
+- Limites (Déduction :) : autodiffusion sans champ, donc pas directement le transport sous courant ; la conclusion dépend de la fraction et de la percolation du LLZO.
+- Figures : non reproduites (page ACS non accessible depuis l'environnement de la veille).
+- Intérêt : ★★★</p>
+<h2>Liants</h2>
+<hr/><p><strong>[A1, A3] From Passive Frameworks to Interfacial Integration: An Amphiphilic Binder for High-Voltage LiCoO₂</strong>
+- Référence : S. Wu et al., <em>Adv. Mater.</em>, e76150, en ligne le 16/12/2026 — Accès : payant
+- DOI : <a href="https://doi.org/10.1002/adma.76150">10.1002/adma.76150</a>
+- Apport clé : liant « PPy » : PAA greffé par la 1-pyrèneméthylamine ; liaisons H avec LCO et π-π avec le Super P.
+  - Démontré : LCO à 4,6 V : 225 mAh g⁻¹ après 50 cycles ; pouch graphite‖LCO de 1,2 Ah, 79,4 % après 1000 cycles.
+  - Affirmé par les auteurs : répartition uniforme des composants ; CEI fine et dense ; moins de réactions parasites, de dissolution des métaux et de fissuration.
+- Méthode : non détaillée dans le résumé.
+- Limites (Déduction :) : tension de coupure de la pouch non précisée ; 50 cycles seulement à 4,6 V en demi-cellule.
+- Figures : non reproduites (article payant).
+- Intérêt : ★★★</p>
+<hr/><p><strong>[A1, A4] Multiform-Bonded Conductive Binder-Reinforced Silicon@Vertical Graphene Anode</strong>
+- Référence : Y. Su et al., <em>Molecules</em> 31(24), 4648, en ligne le 16/12/2026 — Accès : <strong>ouvert (CC BY 4.0)</strong>
+- DOI : <a href="https://doi.org/10.3390/molecules31244648">10.3390/molecules31244648</a>
+- Apport clé : liant conducteur PPLS (lignosulfonate de sodium + PEDOT:PSS) sur Si enveloppé de graphène vertical.
+  - Démontré : 1529,2 mAh g⁻¹ après 300 cycles à 1,0 A g⁻¹ ; 1270,2 mAh g⁻¹ à 8,0 A g⁻¹ ; Si@VG/PPLS‖NCM811 136,1 mAh g⁻¹, 84,0 % après 100 cycles.
+  - Affirmé par les auteurs : liaisons H, interactions électrostatiques et π-π combinées, donc meilleure adhésion et réseau conducteur 3D.
+- Méthode : MEB, FTIR, Raman, DRX, GITT, XPS.
+- Limites (Déduction :) : effet du liant et du graphène vertical difficile à séparer ; charge surfacique à vérifier.
+- Figures (extraites de l'article, CC BY 4.0) :</p>
+<p><img style="max-width:100%;height:auto" alt="Figure 1, Su et al., Molecules 2026" src="https://mdpi-res.com/molecules/molecules-31-04648/article_deploy/html/images/molecules-31-04648-g001-550.jpg" /></p>
+<p><em>Figure 1 — Conception et synthèse de l'anode composite Si@VG/PPLS. © Y. Su et al., Molecules 2026, <a href="https://doi.org/10.3390/molecules31244648">10.3390/molecules31244648</a>, CC BY 4.0.</em></p>
+<p><img style="max-width:100%;height:auto" alt="Figure 4, Su et al., Molecules 2026" src="https://mdpi-res.com/molecules/molecules-31-04648/article_deploy/html/images/molecules-31-04648-g004-550.jpg" /></p>
+<p><em>Figure 4 — Cyclage long des anodes Si@VG/PPLS, Si@VG/PEDOT:PSS et Si@VG/PAA/CB. © Y. Su et al., Molecules 2026, <a href="https://doi.org/10.3390/molecules31244648">10.3390/molecules31244648</a>, CC BY 4.0.</em>
+- Intérêt : ★☆☆</p>
+<h2>A4 — Mécanique des interfaces (revue)</h2>
+<hr/><p><strong>[A4, A3] Contact-state memory at polymer-electrolyte interfaces: viscoelastic relaxation, pressure history, and adaptive recovery</strong>
+- Référence : X. Liu, W. Jia, <em>Front. Mech. Eng.</em>, en ligne le 16/12/2026 — Accès : <strong>ouvert (CC BY 4.0)</strong>
+- DOI : <a href="https://doi.org/10.3389/fmech.2026.2033751">10.3389/fmech.2026.2033751</a>
+- Apport clé : revue du contact électrolyte polymère / électrode au fil de l'histoire de la cellule (assemblage, repos, cyclage, température), formalisée comme « mémoire de l'état de contact ».
+  - Affirmé par les auteurs : cadre quantitatif réduit reliant relaxation de contrainte et compliance du montage, courant nominal et recul local du Li, aire active et résistance interfaciale ; critère de conception : répartir compliance et mobilité de réparation entre électrolyte, électrode et emballage.
+- Méthode : revue avec exemples analytiques.
+- Limites (Déduction :) : synthèse sans données nouvelles ; utile surtout pour concevoir les protocoles de pression.
+- Figures : non reproduites (une revue reprend souvent des figures de tiers sous d'autres licences).
+- Intérêt : ★★☆</p>
+<h2>Signalés (résumé non accessible)</h2>
+<ul>
+<li><strong>Nanofiber-interlocked gel electrolytes… all-climate and high-voltage Li metal batteries</strong>, <em>Nano Energy</em>, en ligne le 15/12/2026 — <a href="https://doi.org/10.1016/j.nanoen.2026.112711">10.1016/j.nanoen.2026.112711</a>.</li>
+<li><strong>Qualifying alternatives to PFAS in lithium-ion batteries from coating to recycling</strong>, ChemRxiv (préprint, non relu), 18/12/2026 — <a href="https://doi.org/10.26434/chemrxiv.15014370/v1">10.26434/chemrxiv.15014370/v1</a> ; concerne les liants fluorés.</li>
+</ul>
+<h2>Tendances</h2>
+<ul>
+<li>Déduction : l'ancrage de l'anion (liaisons H, MOF, groupes cyano) remplace la seule dilution du sel pour remonter t⁺ ; il faut regarder la méthode de mesure avant de comparer les valeurs.</li>
+<li>Déduction : la plupart des électrolytes « solides » de la semaine contiennent un plastifiant ou un solvant ; la frontière SPE/GPE reste floue dans les titres.</li>
+<li>Déduction : les méthodes isotopiques à l'échelle nanométrique (HIM-SIMS) commencent à trancher la question du chemin du Li⁺ dans les hybrides.</li>
+</ul>
+<p><a href="https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-20.html">Version complète avec sommaire et tableau récapitulatif</a></p></div>]]></content:encoded>
+    </item>
     <item>
       <title>Veille polymères–batteries Li — semaine du 07/12/2026</title>
       <link>https://kazoo-007.github.io/veille-polymeres-lithium/syntheses/2026-12-13.html</link>
