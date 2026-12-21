@@ -5,4 +5,4 @@ Synthèse hebdomadaire (chaque dimanche à 20h, heure de Paris) des articles sur
 - Fil RSS : https://kazoo-007.github.io/veille-polymeres-lithium/feed.xml
 - Page : https://kazoo-007.github.io/veille-polymeres-lithium/
 - Synthèses : `syntheses/AAAA-MM-JJ.md` et `.html`
-- Consignes : `prompt-veille-hebdo.md`
+- Consignes : skill Claude `veille-scientifique` (voir `prompt-veille-hebdo.md`)
